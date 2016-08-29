@@ -79,6 +79,8 @@ handle_search_result(
 ```
 
 ## State Machine Module
+This Module will help you with guiding users through different states of your bot.
+
 ```ruby
    #--> self.state_action
    #--> self.state_go
@@ -86,6 +88,8 @@ handle_search_result(
 ```
 
 ## Broadcast Module
+This Module will Broadcast to either all users or the ones who subscribed a specific list. You can call the blacklist function to allow unsubscribing from notifications. 
+
 ```ruby
    #--> self.handle_blacklist
    #--> self.broadcast_all
@@ -95,23 +99,30 @@ handle_search_result(
 ```
 
 ## User Roulette Module
+This Module will create random 1:1 connections between your users.
+
 ```ruby
    #--> self.roulette_message
    #--> self.handle_roulette_messege_response
 ```
 
 ## Browser Module
+This Module can be used for Browser emulation.
 ```ruby
    #--> self.
    #--> self.
 ```
 
 ## CSV Lookup Module
+This Module will lookup the search string and will return the best match.
+
 ```ruby
    #--> Google Spreadsheet Lookup Module
 ```
 
 ## Question Module
+This Module allows you to create somethign similar to web forms on the internet. The bot will ask a set of questions and can compute a answer based on the search questions.
+
 ```ruby
    #--> self.ask_questions
    #--> self.compute_answer
