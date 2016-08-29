@@ -16,11 +16,28 @@ self.get_message
 
 
 ## Emoji Module
+Most of the time you will not need the Emoji Module because it is already integrated into the reply module.
 
+
+This function will return the UTF-8 representation of the given [Emoji Name](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
+```ruby
 get_emoji(name)
+```
+This function will send a reply message with the UTF-8 representation of the given [Emoji Name](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
+```ruby
 reply_emoji(name)
+```
+
+This function will be always used with the reply_message function of the repy module. It will search for emoji names surrounded with : and replaces them with the UTF-8 representation of the given [Emoji Name]
+```ruby
 compute_emojis(content)
+```
+
+This function is the opposite of the function above.
+```ruby
 parse_emojis(content)
+```
+
 
 ## Web Search Module
 
