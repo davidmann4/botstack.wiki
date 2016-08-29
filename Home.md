@@ -1,6 +1,6 @@
 Welcome to the fb-chatbot-framework-rails wiki!
 
-!Work in progress!
+**!Work in progress!**
 
 You can find the Bot logic in lib/bot. Put your main Logic into bot_logic.rb - you can use different modules to speed up your bot development.
 
