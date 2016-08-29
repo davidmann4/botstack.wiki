@@ -8,12 +8,33 @@ You can find the Bot logic in lib/bot. Put your main Logic into bot_logic.rb - y
 
 ## Reply Module
 
-self.reply_message(msg, options={})
-self.reply_image(img_url)
-self.reply_html(html)
-self.reply_bubble
-self.get_message
+This function will reply a message back to the user who sent one. you can use Spintax and Emojs.
+```ruby
+ def reply_message(msg, options={})
 
+ def example()
+  reply_message "make {:pizza:|:sushi:|:lemon:} great again!"
+ end
+```
+
+This function will send an image back to the user who sent a message to your bot.
+```ruby
+ def reply_image(img_url)
+```
+
+This function will render HTML and send an image back to the user who sent a message to your bot.
+```ruby
+ def reply_html(html)
+```
+
+This function will render a bubble and send it to the user.
+```ruby
+ def reply_bubble
+```
+This function will return a string containing the message a user sent to your bot.
+```ruby
+ def get_message
+```
 
 ## Emoji Module
 Most of the time you will not need the Emoji Module because it is already integrated into the reply module.
@@ -21,21 +42,21 @@ Most of the time you will not need the Emoji Module because it is already integr
 
 This function will return the UTF-8 representation of the given [Emoji Name](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
 ```ruby
-get_emoji(name)
+ def get_emoji(name)
 ```
 This function will send a reply message with the UTF-8 representation of the given [Emoji Name](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
 ```ruby
-reply_emoji(name)
+ def reply_emoji(name)
 ```
 
 This function will be always used with the reply_message function of the repy module. It will search for emoji names surrounded with : and replaces them with the UTF-8 representation of the given [Emoji Name]
 ```ruby
-compute_emojis(content)
+ def compute_emojis(content)
 ```
 
 This function is the opposite of the function above.
 ```ruby
-parse_emojis(content)
+ def parse_emojis(content)
 ```
 
 
