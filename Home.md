@@ -69,7 +69,8 @@ search_request_on_website(
 	url: "http://www.example.com/",
 	form_name: 'search',
 	result_css_selector: '.result > a',
-	image_css_selector: 'img'
+	image_css_selector: 'img',
+	button_text: 'more infos'
 )
 
 handle_search_result(
