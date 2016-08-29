@@ -1,8 +1,9 @@
 Welcome to the fb-chatbot-framework-rails wiki!
 
 
-MODULES
+#MODULES
 
+## Web Search Module
 
 ```ruby
 	search_request_on_website(
