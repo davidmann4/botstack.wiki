@@ -4,6 +4,23 @@ Welcome to the fb-chatbot-framework-rails wiki!
 
 You can find the Bot logic in lib/bot. Put your main Logic into bot_logic.rb - you can use different modules to speed up your bot development.
 
+#BASIC USAGE
+Put all your logic into lib/bot. We've already prepared everything for you to kickstart your project.
+
+**@fb_params** holds 
+**@request_type** holds the type of the request. Could be one of the following:
+* DELIVERY (maybe will be removed in the future, to disruptive)
+* OPTIN
+* CALLBACK
+* TEXT
+* IMAGE -> @fb_params has the url to the image
+* LOCATION-> @fb_params has the long / lat 
+* AUDIO -> @fb_params has the url to the mp3 file
+* ATTACHMENT_UNKNOWN -> @fb_params has the url to the ATTACHMENT_UNKNOWN (mostly http links fucked up with fb outbound link system)
+**@current_user** hold infos of your current user (last seen, state machine, user id ...)
+
+
+
 #MODULES
 
 ## Reply Module
