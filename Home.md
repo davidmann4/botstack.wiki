@@ -82,10 +82,32 @@ handle_search_result(
 ## State Machine Module
 This Module will help you with guiding users through different states of your bot.
 
+Example usage of the State Machine Module:
 ```ruby
-   #--> self.state_action
-   #--> self.state_go
-   #--> self.state_reset
+class BotLogic < BaseBotLogic
+
+	def self.bot_logic
+		state_action 0, :greeting
+		state_action 1, :turorial
+		state_action 2, :bye
+	end
+
+	def self.greeting
+		reply_message "greeting"
+		state_go
+	end 
+
+	def self.turorial
+		reply_message "turorial"
+		state_go
+	end 
+
+	def self.bye
+		reply_message "bye"
+		state_reset
+	end 
+
+end
 ```
 
 ## Broadcast Module
