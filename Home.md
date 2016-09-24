@@ -1,4 +1,4 @@
-Welcome to the fb-chatbot-framework-rails wiki!
+Welcome to the botstack wiki!
 
 **!Work in progress!**
 
